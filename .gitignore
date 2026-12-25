@@ -1,0 +1,14 @@
+# 个人数据：清单、已下载状态、图片，一律不入库
+douyin_ids.json
+*_ids.json
+state.json
+downloads/
+*.jpeg
+*.jpg
+*.webp
+*.zip
+__pycache__/
+
+.download_state.json
+no_images.json
+not_original.json
