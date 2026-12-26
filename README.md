@@ -1,8 +1,43 @@
-# douyin-dm-image-downloader
+<div align="center">
 
-抖音私信图文批量下载：书签提取+原图无水印下载，支持单条链接 | Douyin DM image downloader: bookmarklet extraction + watermark-free original downloads, single-link supported
+<img src="assets/banner.png" alt="抖音私信图文下载器 Douyin DM Image Downloader" width="100%">
+
+# 抖音私信图文下载器
+
+### Douyin DM Image Downloader
+
+**原图 · 无水印 · 批量提取** —— 书签提取 + 图形界面，单条链接也能下
+
+**Original resolution · No watermark · Batch extraction** — bookmarklet + GUI, single-link supported
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](#快速开始单条下载)
+[![No watermark](https://img.shields.io/badge/Watermark-free-green.svg)](#常见问题)
 
 [中文](#中文) · [English](#english)
+
+</div>
+
+---
+
+## ✨ 功能 / Features
+
+| 功能 | 说明 |
+| --- | --- |
+| 🎬 单条链接下载 | 粘贴分享链接或整段分享文案，整组图片一次下好 |
+| 📩 私信批量提取 | 书签/油猴面板按日期范围慢滑提取，防漏收、确认制停止 |
+| 🖼️ 原图无水印 | 原图尺寸逐张校验，逐张落盘不打包，按作者_作品ID 分文件夹 |
+| 🔁 增量去重 | 重新提取再跑，只补新增，已下过的自动跳过 |
+| 🖥️ 图形界面 + 命令行 | 小白双击界面，极客用命令行 |
+
+| Feature | Description |
+| --- | --- |
+| 🎬 Single-link download | Paste a share link or full share text; whole image set in one click |
+| 📩 DM batch extraction | Bookmarklet/userscript panel, date-range slow-scroll extraction, no missed cards |
+| 🖼️ Original, no watermark | Per-image size checks, individual files, per-post folders |
+| 🔁 Incremental | Re-run anytime; only new posts are downloaded |
+| 🖥️ GUI + CLI | Friendly GUI for everyone, CLI for power users |
 
 ---
 
